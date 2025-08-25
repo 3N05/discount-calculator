@@ -13,9 +13,6 @@ Enter the original price of the item: 100
 Enter the discount percentage: 25
 Discount applied! The final price is: 75.00
 
-csharp
-Copy
-Edit
 
 ## How to run
 1. Make sure you have Python installed on your computer.
